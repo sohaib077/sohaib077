@@ -1,0 +1,14 @@
+{
+  "name": "profile-design",
+  "private": true,
+  "type": "module",
+  "description": "Draws the SVGs in ../assets for the profile README.",
+  "scripts": {
+    "build": "node generate.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/geist-mono": "6.0.1",
+    "@fontsource/geist-sans": "6.0.0",
+    "fontkit": "2.0.4"
+  }
+}
