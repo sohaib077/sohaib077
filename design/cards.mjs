@@ -1,7 +1,7 @@
 import { Doc, measure } from './kit.mjs';
 import { cards } from './content.mjs';
 
-const W = 408; // two fit side by side in the README column, even in a 1280px window
+const W = 408; // drawing size; the README shows cards at 384 so two fit per row in a 1229px window
 const H = 244;
 const MID = 106; // vertical centre of every diagram
 

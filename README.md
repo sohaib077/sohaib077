@@ -11,12 +11,12 @@ Software Engineer in Cairo, working with **Flutter** and **Java Spring Boot**. S
 Six projects, each drawn as the problem that made it interesting. Click a card for the full story.
 
 <p align="center">
-<a href="https://sohaieb-portfolio.vercel.app/projects/rkz"><img src="./assets/card-rkz.svg" alt="RKZ, a trivia platform with 20,000+ players. New backend, same UI: moved from Firebase to REST behind one interface."></a>
-<a href="https://github.com/sohaib077/alyousr-java-backend"><img src="./assets/card-alyousr.svg" alt="AL-YOUSR, an expense system with 60+ endpoints. Two reviewers, one expense: the first approval wins, the second gets a 409."></a>
-<a href="https://sohaieb-portfolio.vercel.app/projects/el-marwa"><img src="./assets/card-elmarwa.svg" alt="EL-MARWA, an e-learning app with 6,000+ students. Paid files stay in the app: PDFs are encrypted on disk and opened only in memory."></a>
-<a href="https://sohaieb-portfolio.vercel.app/projects/mobiwall"><img src="./assets/card-mobiwall.svg" alt="MOBI-WALL, a parental control app and A+ graduation project. Where Flutter stops, Java starts: a native service blocks restricted apps as they open."></a>
-<a href="https://sohaieb-portfolio.vercel.app/projects/shal7"><img src="./assets/card-shalah.svg" alt="SHALAH, a real-time 2v2 card game. Four phones, no game server: one phone hosts, and if it leaves, another takes over."></a>
-<a href="https://sohaieb-portfolio.vercel.app/projects/shehub"><img src="./assets/card-shehub.svg" alt="SHE-HUB, a corporate e-learning app. Close the app, keep your place: progress is saved on the device, so videos resume."></a>
+<a href="https://sohaieb-portfolio.vercel.app/projects/rkz"><img width="384" src="./assets/card-rkz.svg" alt="RKZ, a trivia platform with 20,000+ players. New backend, same UI: moved from Firebase to REST behind one interface."></a>
+<a href="https://github.com/sohaib077/alyousr-java-backend"><img width="384" src="./assets/card-alyousr.svg" alt="AL-YOUSR, an expense system with 60+ endpoints. Two reviewers, one expense: the first approval wins, the second gets a 409."></a>
+<a href="https://sohaieb-portfolio.vercel.app/projects/el-marwa"><img width="384" src="./assets/card-elmarwa.svg" alt="EL-MARWA, an e-learning app with 6,000+ students. Paid files stay in the app: PDFs are encrypted on disk and opened only in memory."></a>
+<a href="https://sohaieb-portfolio.vercel.app/projects/mobiwall"><img width="384" src="./assets/card-mobiwall.svg" alt="MOBI-WALL, a parental control app and A+ graduation project. Where Flutter stops, Java starts: a native service blocks restricted apps as they open."></a>
+<a href="https://sohaieb-portfolio.vercel.app/projects/shal7"><img width="384" src="./assets/card-shalah.svg" alt="SHALAH, a real-time 2v2 card game. Four phones, no game server: one phone hosts, and if it leaves, another takes over."></a>
+<a href="https://sohaieb-portfolio.vercel.app/projects/shehub"><img width="384" src="./assets/card-shehub.svg" alt="SHE-HUB, a corporate e-learning app. Close the app, keep your place: progress is saved on the device, so videos resume."></a>
 </p>
 
 **RKZ** &nbsp;[Google Play](https://play.google.com/store/apps/details?id=com.rkzsa.game) · [Video](https://www.instagram.com/reel/DG5xo7tNUap/)<br>
