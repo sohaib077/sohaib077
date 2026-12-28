@@ -7,17 +7,24 @@ const LOOP = 9; // seconds
 const OUT = 6; // the tap lands, % of the loop
 const BACK = 80; // the response has fully arrived
 
-/** The SM mark, split down the middle: S on the client colour, M on the server colour. */
-function mark(doc, x, y, size) {
+/** The SM mark: one line that starts as an S on the client side and becomes an M on the server side. Returns its width. */
+function mark(doc, x, y, height) {
   const { t } = doc;
-  const r = size * 0.24;
-  const half = size / 2;
-  const letters = (d, stroke) => `<path d="${d}" fill="none" stroke="${stroke}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
-  doc.add(
-    `<path d="M${x + half} ${y}H${x + r}a${r} ${r} 0 0 0 -${r} ${r}V${y + size - r}a${r} ${r} 0 0 0 ${r} ${r}H${x + half}z" fill="${t.client}"/>`,
-    `<path d="M${x + half} ${y}H${x + size - r}a${r} ${r} 0 0 1 ${r} ${r}V${y + size - r}a${r} ${r} 0 0 1 -${r} ${r}H${x + half}z" fill="${t.server}"/>`,
-    `<g transform="translate(${x} ${y}) scale(${size / 64})">${letters('M25 23.8C23.6 21.2 21.4 20 18.6 20 14.6 20 12 22.2 12 25.8 12 29.4 15 30.7 18.5 31.8 22 32.9 25 34.3 25 38.1 25 41.8 22.2 44 18.4 44 15.4 44 13 42.6 11.5 40.2', t.onClient)}${letters('M38 44V20L45.5 34 53 20V44', t.onServer)}</g>`,
+  const s = height / 52; // drawn on a 94 x 52 grid
+  const turn = doc.id('g');
+  const edge = doc.id('c');
+  doc.defs.push(
+    `<linearGradient id="${turn}" gradientUnits="userSpaceOnUse" x1="22" x2="43" y1="0" y2="0"><stop stop-color="${t.client}"/><stop offset="1" stop-color="${t.server}"/></linearGradient>`,
+    `<clipPath id="${edge}"><path d="M0 0H94.5V52H0z"/></clipPath>`,
   );
+  doc.add(
+    `<g transform="translate(${x} ${y})scale(${+s.toFixed(4)})" fill="none" stroke-width="7" stroke-miterlimit="10" clip-path="url(#${edge})">`,
+    `<path d="M2.5 48.5H21.75a11.25 11.25 0 0 0 0-22.5H14.75a11.25 11.25 0 0 1 0-22.5H22" stroke="${t.client}"/>`,
+    `<path d="M21.5 3.5H44" stroke="url(#${turn})"/>`,
+    `<path d="M47 52V3.5L69 37 91 3.5V52" stroke="${t.server}"/>`,
+    '</g>',
+  );
+  return 94.5 * s;
 }
 
 function headline(doc, lines, x, y, size, step) {
@@ -93,8 +100,8 @@ export function heroWide() {
   const doc = new Doc(840, 452, LABEL);
   const { t } = doc;
   doc.panel(640, 70, 420);
-  mark(doc, 40, 36, 30);
-  doc.text(c.name, { font: 'sans500', size: 16, x: 82, y: 56.5 });
+  const named = 40 + mark(doc, 40, 39, 24) + 14;
+  doc.text(c.name, { font: 'sans500', size: 16, x: named, y: 56.5 });
   doc.text(c.role, { font: 'mono400', size: 12.5, track: 0.08, x: 800, y: 56, anchor: 'end', fill: t.sub });
   headline(doc, c.headline, 38, 146, 64, 66);
 
@@ -145,9 +152,9 @@ export function heroNarrow() {
   const doc = new Doc(400, 672, LABEL);
   const { t } = doc;
   doc.panel(330, 90, 320);
-  mark(doc, 28, 28, 32);
-  doc.text(c.name, { font: 'sans500', size: 17, x: 72, y: 43 });
-  doc.text(c.role, { font: 'mono400', size: 12, track: 0.08, x: 72, y: 60, fill: t.sub });
+  const named = 28 + mark(doc, 28, 32, 27) + 14;
+  doc.text(c.name, { font: 'sans500', size: 17, x: named, y: 43 });
+  doc.text(c.role, { font: 'mono400', size: 12, track: 0.08, x: named, y: 60, fill: t.sub });
   headline(doc, c.headlineNarrow, 26, 126, 53, 54);
 
   const top = 316;

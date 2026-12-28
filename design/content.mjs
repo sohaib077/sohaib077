@@ -103,3 +103,81 @@ export const trace = [
     dates: 'Nov 2025 – Dec 2026',
   },
 ];
+
+// Four columns, in the order a request meets them. [name, icon, lead?] Icons come from icons.mjs.
+export const stack = [
+  {
+    label: 'CLIENT',
+    voice: 'client',
+    items: [
+      ['Flutter', 'flutter', true],
+      ['Dart', 'dart', true],
+      ['BLoC/Cubit', 'bloc'],
+      ['RxDart', 'streams'],
+      ['Flutter Web', 'globe'],
+      ['Android', 'android'],
+      ['iOS', 'apple'],
+      ['Kotlin', 'kotlin'],
+    ],
+  },
+  {
+    label: 'SERVER',
+    voice: 'server',
+    items: [
+      ['Java', 'java', true],
+      ['Spring Boot', 'leaf', true],
+      ['Spring Security', 'shield'],
+      ['JWT', 'key'],
+      ['Node.js', 'node'],
+      ['REST', 'rest'],
+      ['WebSockets', 'socket'],
+      ['Server-Sent Events', 'sse'],
+    ],
+  },
+  {
+    label: 'DATA',
+    voice: 'server',
+    items: [
+      ['PostgreSQL', 'database', true],
+      ['SQL Server', 'server'],
+      ['Hibernate', 'layers'],
+      ['Flyway', 'route'],
+      ['Firebase', 'firebase'],
+      ['Supabase', 'supabase'],
+      ['SQLite', 'feather'],
+      ['Hive', 'hexagon'],
+    ],
+  },
+  {
+    label: 'DELIVERY',
+    voice: 'server',
+    items: [
+      ['Docker', 'docker', true],
+      ['GitHub Actions', 'actions'],
+      ['JUnit', 'flask'],
+      ['Testcontainers', 'container'],
+      ['bloc_test', 'tube'],
+      ['fastlane', 'fastlane'],
+      ['Shorebird', 'bird'],
+      ['Sentry', 'sentry'],
+    ],
+  },
+];
+
+// Large buttons: `solid` is the one to press first.
+export const buttons = {
+  portfolio: { label: 'Portfolio', icon: 'globe', solid: true },
+  linkedin: { label: 'LinkedIn', icon: 'linkedin' },
+  email: { label: 'Email', icon: 'mail' },
+  hello: { label: 'Say hello', icon: 'send', solid: true },
+};
+
+// Small links under the project cards. On phones only the icon is shown.
+export const links = {
+  googleplay: { label: 'Google Play', icon: 'googleplay', voice: 'client' },
+  appstore: { label: 'App Store', icon: 'appstore', voice: 'client' },
+  video: { label: 'Video', icon: 'play', voice: 'client' },
+  demo: { label: 'Live demo', icon: 'globe', voice: 'client' },
+  code: { label: 'Code', icon: 'code', voice: 'server' },
+  docs: { label: 'API docs', icon: 'docs', voice: 'server' },
+};

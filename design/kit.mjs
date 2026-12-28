@@ -1,6 +1,7 @@
 // Small drawing toolkit: theme tokens, outlined text and CSS motion helpers.
 import { readFileSync } from 'node:fs';
 import * as fontkit from 'fontkit';
+import { logos, lines } from './icons.mjs';
 
 const load = (family, weight) =>
   fontkit.create(
@@ -140,6 +141,18 @@ export class Doc {
   }
   path(d, { stroke = this.t.line, sw = 1.5, attrs = '' } = {}) {
     return this.add(`<path d="${d}" fill="none" stroke="${stroke}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"${attrs}/>`);
+  }
+
+  /** An icon centred in a `size` square whose top left corner is x, y. */
+  icon(name, x, y, size, color) {
+    if (logos[name]) {
+      const [bx, by, bw, bh] = logos[name].box;
+      const s = (size * (logos[name].scale || 0.9)) / Math.max(bw, bh); // solid logos look heavier than line icons
+      const move = `translate(${n(x + size / 2 - (bx + bw / 2) * s)} ${n(y + size / 2 - (by + bh / 2) * s)})scale(${n(s, 5)})`;
+      return this.add(`<path fill="${color}" transform="${move}" d="${logos[name].d}"/>`);
+    }
+    if (!lines[name]) throw new Error(`No icon called "${name}"`);
+    return this.add(`<g transform="translate(${n(x)} ${n(y)})scale(${n(size / 24, 4)})" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${lines[name]}</g>`);
   }
 
   toString() {

@@ -2,7 +2,11 @@
 
 Software Engineer in Cairo, working with **Flutter** and **Java Spring Boot**. Since 2023 I've shipped 7+ Flutter apps to the App Store and Google Play, one of them with 20,000+ players. I build the server side too: tested REST APIs with Spring Boot and PostgreSQL, like the one drawn above.
 
-**[Portfolio](https://sohaieb-portfolio.vercel.app)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/sohaib-mahmoud-814aa6177/)** &nbsp;·&nbsp; **[Email](mailto:sohaibmahmoud06@gmail.com)**
+<p>
+<a href="https://sohaieb-portfolio.vercel.app"><img src="./assets/button-portfolio.svg" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/sohaib-mahmoud-814aa6177/"><img src="./assets/button-linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:sohaibmahmoud06@gmail.com"><img src="./assets/button-email.svg" alt="Email"></a>
+</p>
 
 <br>
 
@@ -19,12 +23,26 @@ Six projects, each drawn as the problem that made it interesting. Click a card f
 <a href="https://sohaieb-portfolio.vercel.app/projects/shehub"><img width="384" src="./assets/card-shehub.svg" alt="SHE-HUB, a corporate e-learning app. Close the app, keep your place: progress is saved on the device, so videos resume."></a>
 </p>
 
-**RKZ** &nbsp;[Google Play](https://play.google.com/store/apps/details?id=com.rkzsa.game) · [Video](https://www.instagram.com/reel/DG5xo7tNUap/)<br>
-**AL-YOUSR** &nbsp;[Code](https://github.com/sohaib077/alyousr-java-backend) · [Live demo](https://alyousr.pages.dev) · [API docs](https://alyousr-api.onrender.com/swagger-ui.html)<br>
-**EL-MARWA** &nbsp;[Google Play](https://play.google.com/store/apps/details?id=net.codexeg.elmarwa) · [App Store](https://apps.apple.com/eg/app/id6642664863) · [Video](https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_my-new-flutter-app-activity-7247657526509355010-q0_t)<br>
-**MOBI-WALL** &nbsp;[Video](https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_simple-parental-control-app-using-flutter-activity-7231678982222413825-QaU7)<br>
-**SHALAH** &nbsp;[Video](https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_my-new-flutter-card-game-complicated-activity-7255938228027842560-D1Ck)<br>
-**SHE-HUB** &nbsp;[Google Play](https://play.google.com/store/apps/details?id=com.obmeducation.shehub) · [Video](https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_our-new-app-shehub-using-flutter-activity-7335649659010318337-vh2-)
+<p>
+<samp><b>RKZ</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp>
+<a href="https://play.google.com/store/apps/details?id=com.rkzsa.game"><picture><source media="(max-width: 600px)" srcset="./assets/link-googleplay-narrow.svg"><img src="./assets/link-googleplay.svg" align="absmiddle" alt="RKZ on Google Play"></picture></a>
+<a href="https://www.instagram.com/reel/DG5xo7tNUap/"><picture><source media="(max-width: 600px)" srcset="./assets/link-video-narrow.svg"><img src="./assets/link-video.svg" align="absmiddle" alt="RKZ video"></picture></a><br>
+<samp><b>AL-YOUSR</b>&nbsp;&nbsp;&nbsp;</samp>
+<a href="https://github.com/sohaib077/alyousr-java-backend"><picture><source media="(max-width: 600px)" srcset="./assets/link-code-narrow.svg"><img src="./assets/link-code.svg" align="absmiddle" alt="AL-YOUSR source code"></picture></a>
+<a href="https://alyousr.pages.dev"><picture><source media="(max-width: 600px)" srcset="./assets/link-demo-narrow.svg"><img src="./assets/link-demo.svg" align="absmiddle" alt="AL-YOUSR live demo"></picture></a>
+<a href="https://alyousr-api.onrender.com/swagger-ui.html"><picture><source media="(max-width: 600px)" srcset="./assets/link-docs-narrow.svg"><img src="./assets/link-docs.svg" align="absmiddle" alt="AL-YOUSR API docs"></picture></a><br>
+<samp><b>EL-MARWA</b>&nbsp;&nbsp;&nbsp;</samp>
+<a href="https://play.google.com/store/apps/details?id=net.codexeg.elmarwa"><picture><source media="(max-width: 600px)" srcset="./assets/link-googleplay-narrow.svg"><img src="./assets/link-googleplay.svg" align="absmiddle" alt="EL-MARWA on Google Play"></picture></a>
+<a href="https://apps.apple.com/eg/app/id6642664863"><picture><source media="(max-width: 600px)" srcset="./assets/link-appstore-narrow.svg"><img src="./assets/link-appstore.svg" align="absmiddle" alt="EL-MARWA on the App Store"></picture></a>
+<a href="https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_my-new-flutter-app-activity-7247657526509355010-q0_t"><picture><source media="(max-width: 600px)" srcset="./assets/link-video-narrow.svg"><img src="./assets/link-video.svg" align="absmiddle" alt="EL-MARWA video"></picture></a><br>
+<samp><b>MOBI-WALL</b>&nbsp;&nbsp;</samp>
+<a href="https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_simple-parental-control-app-using-flutter-activity-7231678982222413825-QaU7"><picture><source media="(max-width: 600px)" srcset="./assets/link-video-narrow.svg"><img src="./assets/link-video.svg" align="absmiddle" alt="MOBI-WALL video"></picture></a><br>
+<samp><b>SHALAH</b>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</samp>
+<a href="https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_my-new-flutter-card-game-complicated-activity-7255938228027842560-D1Ck"><picture><source media="(max-width: 600px)" srcset="./assets/link-video-narrow.svg"><img src="./assets/link-video.svg" align="absmiddle" alt="SHALAH video"></picture></a><br>
+<samp><b>SHE-HUB</b>&nbsp;&nbsp;&nbsp;&nbsp;</samp>
+<a href="https://play.google.com/store/apps/details?id=com.obmeducation.shehub"><picture><source media="(max-width: 600px)" srcset="./assets/link-googleplay-narrow.svg"><img src="./assets/link-googleplay.svg" align="absmiddle" alt="SHE-HUB on Google Play"></picture></a>
+<a href="https://www.linkedin.com/posts/sohaib-mahmoud-814aa6177_our-new-app-shehub-using-flutter-activity-7335649659010318337-vh2-"><picture><source media="(max-width: 600px)" srcset="./assets/link-video-narrow.svg"><img src="./assets/link-video.svg" align="absmiddle" alt="SHE-HUB video"></picture></a>
+</p>
 
 <sub>AL-YOUSR runs on free hosting, so its first load can take a minute or two.</sub>
 
@@ -40,13 +58,12 @@ Six projects, each drawn as the problem that made it interesting. Click a card f
 
 In the order a request meets it.
 
-<table>
-<tr><td><samp>client</samp></td><td><b>Flutter</b>, <b>Dart</b>, BLoC/Cubit, RxDart, Flutter Web, Android, iOS, Kotlin</td></tr>
-<tr><td><samp>server</samp></td><td><b>Java</b>, <b>Spring Boot</b>, Spring Security, JWT, Node.js, REST, WebSockets, Server-Sent Events</td></tr>
-<tr><td><samp>data</samp></td><td><b>PostgreSQL</b>, SQL Server, Hibernate, Flyway, Firebase, Supabase, SQLite, Hive</td></tr>
-<tr><td><samp>delivery</samp></td><td><b>Docker</b>, GitHub Actions, JUnit, Testcontainers, bloc_test, fastlane, Shorebird, Sentry</td></tr>
-</table>
+<picture><source media="(max-width: 600px)" srcset="./assets/stack-narrow.svg"><img src="./assets/stack.svg" width="100%" alt="Stack, in the order a request meets it. Client: Flutter, Dart, BLoC/Cubit, RxDart, Flutter Web, Android, iOS, Kotlin. Server: Java, Spring Boot, Spring Security, JWT, Node.js, REST, WebSockets, Server-Sent Events. Data: PostgreSQL, SQL Server, Hibernate, Flyway, Firebase, Supabase, SQLite, Hive. Delivery: Docker, GitHub Actions, JUnit, Testcontainers, bloc_test, fastlane, Shorebird, Sentry."></picture>
 
 <br>
 
-Open to software engineering roles: remote, hybrid or Cairo-based. **[Say hello](mailto:sohaibmahmoud06@gmail.com)**
+Open to software engineering roles: remote, hybrid or Cairo-based.
+
+<p>
+<a href="mailto:sohaibmahmoud06@gmail.com"><img src="./assets/button-hello.svg" alt="Say hello by email"></a>
+</p>
