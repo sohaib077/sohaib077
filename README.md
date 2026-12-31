@@ -58,7 +58,7 @@ Six projects, each drawn as the problem that made it interesting. Click a card f
 
 In the order a request meets it.
 
-<picture><source media="(max-width: 600px)" srcset="./assets/stack-narrow.svg"><img src="./assets/stack.svg" width="100%" alt="Stack, in the order a request meets it. Client: Flutter, Dart, BLoC/Cubit, RxDart, Flutter Web, Android, iOS, Kotlin. Server: Java, Spring Boot, Spring Security, JWT, Node.js, REST, WebSockets, Server-Sent Events. Data: PostgreSQL, SQL Server, Hibernate, Flyway, Firebase, Supabase, SQLite, Hive. Delivery: Docker, GitHub Actions, JUnit, Testcontainers, bloc_test, fastlane, Shorebird, Sentry."></picture>
+<picture><source media="(max-width: 600px)" srcset="./assets/stack-narrow.svg"><img src="./assets/stack.svg" width="100%" alt="Stack, in the order a request meets it. Client: Flutter, Dart, BLoC/Cubit, RxDart, Flutter Web, Android, iOS, Kotlin. Server: Java, Spring Boot, Spring Security, JWT, Node.js, REST, WebSockets, Server-Sent Events. Data: PostgreSQL, SQL Server, Hibernate, Flyway, Firebase, Supabase, SQLite, Hive. Delivery: Docker, GitHub Actions, JUnit, Testcontainers, bloc_test, fastlane, Shorebird, Sentry. Generative AI: Claude Code, MCP, Prompt Engineering."></picture>
 
 <br>
 

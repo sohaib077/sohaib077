@@ -164,6 +164,16 @@ export const stack = [
   },
 ];
 
+// A strip under the columns: used to build the work, not part of a request.
+export const ai = {
+  label: 'GENERATIVE AI',
+  items: [
+    ['Claude Code', 'terminal'],
+    ['MCP', 'plug'],
+    ['Prompt Engineering', 'prompt'],
+  ],
+};
+
 // Large buttons: `solid` is the one to press first.
 export const buttons = {
   portfolio: { label: 'Portfolio', icon: 'globe', solid: true },
